@@ -1,0 +1,6 @@
+{
+  "name": "DSA Ledger — Daily Practice & Analytics",
+  "description": "Track daily DSA problem solving, study streaks, topic mastery analytics, and revision queues across 22 curated algorithm and system design topics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
